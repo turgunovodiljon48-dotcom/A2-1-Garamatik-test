@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Modelltest A2.1 · Grammatik</title>
+<meta name="claude:search" content="Nemis tili A2.1 grammatika testi, 25 ta savol (G1–G25), a/b/c variantli. Savollarni oʻtkazib yuborib, keyin qaytib ishlash mumkin; oxirida natija va xatolar roʻyxati chiqadi. Telefon va Telegram Mini App uchun moslangan viktorina.">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--bg:#f6f7f9;--card:#fff;--tx:#1b1f24;--mut:#6b7280;--ac:#2a6fdb;--acs:#e6efff;--ok:#1f9d55;--oks:#e3f6ea;--bad:#d64545;--bads:#fdeaea;--bd:#e2e5ea}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#14171b;--card:#1e2227;--tx:#eceff3;--mut:#9aa3af;--ac:#6ea1ff;--acs:#22324d;--ok:#4cc98a;--oks:#173626;--bad:#ff7b7b;--bads:#3b1f1f;--bd:#2c3239}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#14171b;--card:#1e2227;--tx:#eceff3;--mut:#9aa3af;--ac:#6ea1ff;--acs:#22324d;--ok:#4cc98a;--oks:#173626;--bad:#ff7b7b;--bads:#3b1f1f;--bd:#2c3239}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.w{max-width:560px;margin:0 auto;padding:14px}
+h1{font-size:18px;margin:4px 0 2px}
+.sub{color:var(--mut);font-size:13px;margin-bottom:10px}
+.bar{height:6px;background:var(--bd);border-radius:6px;overflow:hidden;margin:8px 0 10px}
+.bar i{display:block;height:100%;background:var(--ac);width:0;transition:width .2s}
+.nav{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin:14px 0}
+.nav button{aspect-ratio:1;border:1px solid var(--bd);background:var(--card);color:var(--tx);border-radius:8px;font-size:13px;padding:0}
+.nav .a{background:var(--acs);border-color:var(--ac)}
+.nav .s{border-style:dashed;color:var(--mut)}
+.nav .c{outline:2px solid var(--ac)}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:16px}
+.tag{display:flex;justify-content:space-between;color:var(--mut);font-size:13px;margin-bottom:8px}
+.q{font-size:19px;margin:0 0 14px;line-height:1.4}
+.bl{display:inline-block;min-width:44px;border-bottom:2px solid var(--ac);text-align:center;color:var(--ac);font-weight:600}
+.o{display:block;width:100%;text-align:left;padding:13px 14px;margin:8px 0;border:1.5px solid var(--bd);background:var(--card);color:var(--tx);border-radius:12px;font-size:17px}
+.o.on{border-color:var(--ac);background:var(--acs)}
+.o.ok{border-color:var(--ok);background:var(--oks)}
+.o.no{border-color:var(--bad);background:var(--bads)}
+.row{display:flex;gap:10px;margin-top:14px}
+.btn{flex:1;padding:14px;border-radius:12px;border:1.5px solid var(--bd);background:var(--card);color:var(--tx);font-size:16px}
+.btn.p{background:var(--ac);border-color:var(--ac);color:#fff}
+.btn:disabled{opacity:.4}
+.big{font-size:42px;font-weight:700;text-align:center;margin:6px 0}
+.res{border:1px solid var(--bd);border-radius:12px;padding:12px;margin:10px 0;background:var(--card)}
+.res .l{font-size:13px;color:var(--mut)}
+.g{color:var(--ok);font-weight:600}.r{color:var(--bad);font-weight:600}
+.note{font-size:14px;color:var(--mut);margin-top:12px}
+</style>
+</head>
+<body>
+<div class="w" id="app"></div>
+<script>
+var Q=[
+["Als Kind ___ ich jeden Sommer zu meinen Großeltern gefahren.",["habe","bin","war"],1,1],
+["Gestern ___ ich leider keine Zeit, ich musste arbeiten.",["war","hatte","habe"],1,1],
+["___ Woche haben wir Opas 80. Geburtstag gefeiert.",["Letzte","Letzten","Letztes"],0,1],
+["Ich gehe ___ Morgen joggen.",["jede","jeden","jedes"],1,1],
+["Ich arbeite gern im Krankenhaus, weil ___.",["die Arbeit ist wichtig","ist die Arbeit wichtig","die Arbeit wichtig ist"],2,2],
+["Ich bin total müde, ___ ich die ganze Nacht gearbeitet habe.",["weil","deshalb","denn"],0,2],
+["Wir sind umgezogen. Wir vermissen ___ alte Stadt so sehr!",["unsere","unser","unserer"],0,3],
+["Habt ihr schon mit ___ Lehrerin gesprochen?",["eure","euer","eurer"],2,3],
+["Herr und Frau Krüger, ist das ___ Auto?",["ihr","Ihr","euer"],1,3],
+["Mein Kollege ist krank, ___ muss ich heute länger bleiben.",["weil","deshalb","dass"],1,4],
+["Die Präsentation ist schon morgen. Deshalb ___.",["ich arbeite heute länger","arbeite ich heute länger","ich heute länger arbeite"],1,4],
+["Ich spiele ___ zwei Jahren Eishockey.",["seit","über","vor"],0,5],
+["Das Stadtfest dauert ___ 3. ___ 5. Juni.",["von ... bis","vom ... bis zum","am ... bis"],1,5],
+["Das Konzert war lang: Es hat ___ drei Stunden gedauert!",["seit","über","bis"],1,5],
+["Du hast Rückenschmerzen? Du ___ mehr Sport machen.",["solltest","sollte","solltet"],0,6],
+["Wir ___ am Wochenende zusammen schwimmen gehen. Was meinst du?",["könnte","könnten","könntest"],1,6],
+["Ich finde es super, ___ es in der Kantine auch vegetarisches Essen gibt.",["dass","weil","wenn"],0,7],
+["Antonio meint, dass ___.",["das Spiel war spannend","das Spiel spannend war","war das Spiel spannend"],1,7],
+["___ ich Stress habe, gehe ich im Park spazieren.",["Wenn","Dass","Deshalb"],0,8],
+["einladen → die ___",["Einladen","Einladung","Einlader"],1,8],
+["Ich ___ mein Handy abends immer auf den Tisch.",["liege","lege","hänge"],1,9],
+["Das Bild hängt an ___ Wand.",["die","der","den"],1,9],
+["Morgen fahre ich ___ meiner Oma. Sie hat Geburtstag.",["zu","bei","nach"],0,10],
+["Es regnet schon wieder. Ich ___ jetzt so gern am Meer!",["hätte","wäre","würde"],1,11],
+["Entschuldigung, können Sie mir sagen, ___ der Zug pünktlich ist?",["ob","wenn","wie"],0,12]
+];
+var NV="";var R=[
+"Perfekt: harakat fe’llari (fahren, gehen) sein bilan tuziladi → ich bin gefahren. Als Kind = bolaligimda.",
+"haben o‘tgan zamonda (Präteritum) → hatte: Gestern hatte ich keine Zeit.",
+"Woche — ayol roda (die). Akkusativda o‘zgarmaydi: letzte Woche (-e).",
+"der Morgen — Akkusativ (vaqt: har ertalab) → jeden Morgen (-en).",
+"weil dan keyin fe’l gap OXIRIGA o‘tadi: …, weil die Arbeit wichtig ist.",
+"weil = chunki; fe’l oxirida: …, weil ich … gearbeitet habe. (deshalb bu yerda mos emas.)",
+"die Stadt — ayol roda, Akkusativ → unsere alte Stadt (-e).",
+"mit doim Dativ talab qiladi. die Lehrerin → Dativ: mit eurer Lehrerin.",
+"Herr/Frau Krüger — rasmiy murojaat (Siz) → Ihr, bosh harf bilan.",
+"deshalb = shuning uchun. Undan keyin fe’l 2-o‘rinda: deshalb muss ich …",
+"Deshalb dan keyin fe’l 2-o‘rinda turadi: Deshalb arbeite ich heute länger.",
+"seit + Dativ: hozirgacha davom etayotgan vaqt → seit zwei Jahren.",
+"von + Dativ → vom 3. (von dem); bis zum 5. Juni (zu + dem).",
+"über + Akkusativ = …dan ortiq, taxminan: Es hat über drei Stunden gedauert.",
+"Maslahat berish: sollen → Konjunktiv II. du → solltest.",
+"Taklif: Konjunktiv II. wir → könnten: Wir könnten schwimmen gehen.",
+"Fikr bildirgandan keyin dass: Ich finde es super, dass … Fe’l oxirida: …, dass es … gibt.",
+"dass-gapda fe’l oxirida: …, dass das Spiel spannend war.",
+"Wenn = qachonki / har safar: Wenn ich Stress habe, gehe ich …",
+"Fe’ldan ot yasash: einladen → die Einladung (-ung ayol rodadagi ot).",
+"legen = qo‘ymoq (Wohin? → Akkusativ): Ich lege das Handy auf den Tisch. liegen = yotmoq (Wo?).",
+"Wo? (qayerda?) → Dativ. die Wand → an der Wand.",
+"zu + odam = kimningdir oldiga (Dativ): Ich fahre zu meiner Oma.",
+"Orzu: Konjunktiv II. sein → wäre: Ich wäre jetzt so gern am Meer!",
+"ob = -mi (ha/yo‘q savol): …, ob der Zug pünktlich ist. Fe’l oxirida."
+];var N=Q.length,A=new Array(N).fill(-1),S=new Array(N).fill(false),cur=0,done=false,fin=false,LS="nemis-a21";
+try{var sv=JSON.parse(localStorage.getItem(LS)||"null");if(sv&&sv.A&&sv.A.length===N){A=sv.A;S=sv.S||S;cur=sv.cur||0}}catch(e){}
+function save(){try{localStorage.setItem(LS,JSON.stringify({A:A,S:S,cur:cur}))}catch(e){}}
+function $(h){return h}
+function blank(t){return t.replace(/___/g,'<span class="bl">&nbsp;&nbsp;&nbsp;</span>')}
+function fill(i,k){var t=Q[i][0],w=Q[i][1][k].split(" ... ");w.forEach(function(x){t=t.replace("___","<b>"+x+"</b>")});return t}
+function cnt(){return A.filter(function(x){return x>=0}).length}
+function nextOpen(){for(var d=1;d<=N;d++){var j=(cur+d)%N;if(A[j]<0)return j}return -1}
+function go(i){cur=i;save();render()}
+function pick(k){if(A[cur]>=0)return;A[cur]=k;S[cur]=false;save();render()}
+function skip(){S[cur]=true;var j=nextOpen();if(j<0){fin=true;save();render()}else go(j)}
+function next(){var j=nextOpen();if(cur<N-1&&A[cur+1]<0||j<0){if(j<0){fin=true;render();return}}go(j>=0?j:cur)}
+function prev(){if(cur>0)go(cur-1)}
+function finish(){fin=true;done=true;render();window.scrollTo(0,0)}
+function restart(){A=new Array(N).fill(-1);S=new Array(N).fill(false);cur=0;done=false;fin=false;save();render()}
+function head(){
+ var n='<div class="nav">';
+ for(var i=0;i<N;i++){n+='<button class="'+(A[i]>=0?'a':S[i]?'s':'')+(i===cur&&!fin?' c':'')+'" onclick="fin=false;go('+i+')">'+(i+1)+'</button>'}
+ n+='</div>';NV=n;
+ return '<h1>Modelltest A2.1 · Grammatik</h1><div class="sub">Javob berilgan: '+cnt()+' / '+N+(N-cnt()?' · qolgan: '+(N-cnt()):'')+'</div><div class="bar"><i style="width:'+(cnt()/N*100)+'%"></i></div>'}
+function render(){
+ var el=document.getElementById("app"),h="";
+ if(done){h=result()}
+ else if(fin){
+  var left=N-cnt();
+  h=head()+NV+'<div class="card"><p class="q">'+(left?'Hali '+left+' ta savol javobsiz qoldi.':'Hamma savolga javob berdingiz.')+'</p>'+
+  (left?'<p class="note">Yuqoridagi raqamlardan birini bosib, oʻtkazilgan (chiziqli) savolga qaytishingiz mumkin.</p>':'')+
+  '<div class="row">'+(left?'<button class="btn" onclick="fin=false;go(nextOpen()<0?0:nextOpen())">Qaytib ishlash</button>':'')+'<button class="btn p" onclick="finish()">Natijani koʻrish</button></div></div>'}
+ else{
+  var q=Q[cur];
+  h=head()+'<div class="card"><div class="tag"><span>Savol '+(cur+1)+' / '+N+'</span><span>L'+q[3]+(S[cur]?' · oʻtkazilgan':'')+'</span></div><p class="q">'+blank(q[0])+'</p>';
+  q[1].forEach(function(o,k){h+='<button class="o'+(A[cur]>=0?(k===q[2]?' ok':(A[cur]===k?' no':'')):'')+'" onclick="pick('+k+')">'+"abc"[k]+") "+o+'</button>'});
+  if(A[cur]>=0){var gd=A[cur]===q[2];h+='<div class="res" style="border-color:'+(gd?'var(--ok)':'var(--bad)')+'"><div class="'+(gd?'g':'r')+'">'+(gd?'✅ Toʻgʻri!':'❌ Xato. Toʻgʻrisi: '+"abc"[q[2]]+') '+q[1][q[2]])+'</div><div style="margin:4px 0">'+fill(cur,q[2])+'</div><div>📘 '+R[cur]+'</div></div>'}
+  h+='<div class="row"><button class="btn" onclick="prev()"'+(cur?'':' disabled')+'>← Orqaga</button>'+
+  (A[cur]>=0?'<button class="btn p" onclick="next()">Keyingisi →</button>':'<button class="btn" onclick="skip()">Oʻtkazish ⏭</button>')+'</div></div>'+
+  NV+'<div class="row"><button class="btn" onclick="fin=true;render()">Yakunlash</button></div>'}
+ el.innerHTML=h}
+function result(){
+ var ok=0,bad="";
+ for(var i=0;i<N;i++){
+  if(A[i]===Q[i][2])ok++;
+  else bad+='<div class="res"><div class="l">'+(i+1)+'-savol · L'+Q[i][3]+'</div><div>'+(A[i]<0?'<span class="r">Javobsiz</span>':'Sizning javobingiz: <span class="r">'+"abc"[A[i]]+') '+Q[i][1][A[i]]+'</span>')+'</div><div>Toʻgʻrisi: <span class="g">'+"abc"[Q[i][2]]+') '+Q[i][1][Q[i][2]]+'</span></div><div class="l" style="margin-top:6px">'+fill(i,Q[i][2])+'</div></div>'}
+ return '<h1>Natija</h1><div class="big">'+ok+' / '+N+'</div><div class="sub" style="text-align:center">'+Math.round(ok/N*100)+'% toʻgʻri</div>'+
+ (bad?'<h1>Xatolar</h1>'+bad:'<p class="g" style="text-align:center">Hammasi toʻgʻri! 🎉</p>')+
+ '<div class="note">Eslatma: weil / dass / wenn / ob → fe’l oxirida · deshalb → fe’l 2-oʻrinda · Wohin? → Akkusativ, Wo? → Dativ · zu / bei / von → doim Dativ.</div>'+
+ '<div class="row"><button class="btn" onclick="done=false;fin=true;render()">← Orqaga</button><button class="btn p" onclick="restart()">Qaytadan boshlash</button></div>'}
+try{var T=window.Telegram&&window.Telegram.WebApp;if(T){T.ready();T.expand()}}catch(e){}
+render();
+</script>
+</body>
+</html>
